@@ -2,7 +2,8 @@
 
 ###
 
-<p align="left">Mi nombre es Hipólito, soy originario de Veracruz 🦀</p>
+<p align="left">Mi nombre es Hipólito, soy originario de Veracruz 🦀 </p>
+<p>Radicando actualmente en Jalisco.</p>
 
 ###
 
